@@ -1,0 +1,1 @@
+ALTER TABLE "fly-orda".cities ALTER COLUMN name TYPE text;
